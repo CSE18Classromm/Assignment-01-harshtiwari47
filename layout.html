@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: #fafafa;
+    }
+
+    header {
+      background: #333;
+      height: 70px;
+    }
+
+    nav {
+      background: #555;
+      height: 50px;
+      display: flex;
+      gap: 20px;
+      padding: 0 20px;
+      align-items: center;
+    }
+
+    nav div {
+      background: #777;
+      width: 80px;
+      height: 20px;
+      border-radius: 4px;
+    }
+
+    .main-container {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      min-height: 400px;
+    }
+
+    aside {
+      flex: 1;
+      background: #e0e0e0;
+      border-radius: 6px;
+      min-height: 400px;
+    }
+
+    main {
+      flex: 3;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    section {
+      background: white;
+      height: 120px;
+      border-radius: 6px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    article {
+      background: #eef4ff;
+      height: 70px;
+      border-left: 4px solid #0066ff;
+      border-radius: 4px;
+      margin: 15px;
+    }
+
+    footer {
+      background: #444;
+      height: 60px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header></header>
+
+  <nav>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </nav>
+
+  <div class="main-container">
+
+    <aside></aside>
+
+    <main>
+
+      <section>
+        <article></article>
+      </section>
+
+      <section></section>
+
+      <section></section>
+
+    </main>
+
+  </div>
+
+  <footer></footer>
+
+</body>
+</html>
